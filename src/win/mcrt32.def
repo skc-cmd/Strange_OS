@@ -1,0 +1,10 @@
+EXPORTS
+    printf = w32_printf
+    puts = w32_puts
+    strlen = w32_strlen
+    strcmp = w32_strcmp
+    memcpy = w32_memcpy
+    memset = w32_memset
+    malloc = w32_malloc
+    free = w32_free
+    exit = w32_exit

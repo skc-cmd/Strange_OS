@@ -1,0 +1,31 @@
+# 构建产物
+build/
+os.iso
+*.ISO
+*.iso
+
+# 发布包
+*.zip
+*.tar.gz
+
+# 虚拟机文件
+虚拟机/
+*.vmdk
+*.nvram
+*.scoreboard
+*.log
+
+# 固件
+OVMF_CODE.fd
+OVMF_VARS.fd
+
+# Python
+__pycache__/
+*.pyc
+
+# 编辑器
+.vscode/
+.idea/
+
+# 内部工作记忆（不公开）
+.workbuddy/

@@ -1,0 +1,14 @@
+EXPORTS
+    GetStdHandle = w32_GetStdHandle
+    WriteFile = w32_WriteFile
+    ReadFile = w32_ReadFile
+    ExitProcess = w32_ExitProcess
+    GetCommandLineA = w32_GetCommandLineA
+    GetVersion = w32_GetVersion
+    GetModuleHandleA = w32_GetModuleHandleA
+    CloseHandle = w32_CloseHandle
+    Sleep = w32_Sleep
+    GetTickCount = w32_GetTickCount
+    GetCurrentProcessId = w32_GetCurrentProcessId
+    lstrlenA = w32_lstrlenA
+    MultiByteToWideChar = w32_MultiByteToWideChar
